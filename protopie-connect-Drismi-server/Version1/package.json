@@ -1,0 +1,16 @@
+{
+  "name": "date-time-weather-bridge-app",
+  "version": "1.0.0",
+  "description": "ProtoPie Connect bridge app providing date,time and current weather conditions",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Jeff Clarke",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "axios": "^0.27.2",
+    "moment": "^2.29.3",
+    "socket.io-client": "^4.5.1"
+  }
+}

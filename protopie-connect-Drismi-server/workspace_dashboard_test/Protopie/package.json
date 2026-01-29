@@ -1,0 +1,17 @@
+{
+  "name": "protopie-connect-home-assistant-bridge-app",
+  "version": "1.0.0",
+  "description": "ProtoPie Connect bridge app to connect Home Assistant application, controlling a light",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Jeff Clarke",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "home-assistant-js-websocket": "^9.4.0",
+    "socket.io": "^4.8.1",
+    "socket.io-client": "^4.5.1",
+    "ws": "^8.18.1"
+  }
+}
